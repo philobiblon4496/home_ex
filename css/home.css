@@ -1,0 +1,41 @@
+main .banner{
+  width: 100%;
+  min-width: 1300px;
+  height: 320px;
+  background-color: #f6f6f6;
+  
+}
+.banner>.wrap{
+  padding-top: 80px;
+  text-align: center;
+}
+.banner h1{
+  font-size: 36px;
+  line-height: 80px;
+}
+.banner p{
+  font-size: 16px;
+  line-height: 26px;
+}
+
+
+
+.contents>.wrap{
+  display: flex;
+  flex-wrap: wrap;
+}
+.contents .box{
+  width: 325px;
+  height: 280px;
+  position: relative;
+}
+.contents .eye{
+  position: absolute;
+  inset: 0; /* 위치값 없이 같은 위치로 */
+  background: rgba(16, 201, 195, 0.6) url(../img/eye.png) no-repeat center;
+  opacity: 0;
+  transition: 0.5s;
+}
+.contents .box:hover .eye{
+  opacity: 1;
+}

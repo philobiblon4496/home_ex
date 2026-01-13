@@ -1,0 +1,102 @@
+header{
+  min-width: 1300px;
+  height: 80px;
+  background-color: white;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1);
+  z-index: 1;
+}
+header>.wrap{
+  height: 80px;
+  padding: 0 110px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo img{
+  display: block;
+}
+header>.wrap>.navi{
+  display: flex;
+  gap: 32px;
+}
+.navi a{
+  font-size: 15px;
+  color: #191919;
+}
+.navi li.on a{
+  color: #10c9c3;
+  font-weight: bold;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

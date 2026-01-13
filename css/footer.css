@@ -1,0 +1,29 @@
+footer{
+  width: 100%;
+  min-width: 1300px;
+  height: 280px;
+  background-color: #141414;
+  color: #bcbcbc;
+}
+footer>.wrap{
+  padding: 80px 110px 0;
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  line-height: 25px;
+}
+.author h2{
+  font-size: 16px;
+  color: white;
+  margin-bottom: 20px;
+}
+.menu{
+  display: flex;
+  gap: 70px;
+}
+.menu a{
+  color: #bcbcbc;
+}
+.menu a:hover{
+  color: #10c9c3;
+}
